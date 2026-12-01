@@ -1,6 +1,6 @@
 +++
 title = "What's happening now"
-date = 2026-11-05T14:09:23-05:00
+date = 2026-12-01T08:38:33-05:00
 tags = [
     "now",
     "publishing"
@@ -13,16 +13,16 @@ draft = false
 
 <div align="center"><img src="https://milkfish08.s3.amazonaws.com/photo/blog/comets.jpeg" height=600 width=417 alt="Engraving of cometary orbits through the solar system" title="Comets" /></div><br clear="all" />
 
-* I have put up [a page](/post/4q2026) that will contain all my publications for the last three months of this year.
-* Today I began the last four weeks of continuous infusion for my leukemia.
-I am on track to finish treatment just before Christmas.
+* I have updated the links to the latest set of [published poems](/post/4q2026).
+* This is my last week on immunotherapy infusions.
+I still have some injections to take to safeguard my central nervous system, and then I'll be done with treatments before Christmas!
 
 # Presently reading
 
-* __Red Famine: Stalin's War on Ukraine__ by Anne Applebaum
+* __Selections from the Cherubinic Seraphim__ by Angelus Silesius
 * __The Ladies' Paradise__ by &Eacute;mile Zola (audiobook)
-* __Here in Our Auschwitz, and Other Stories__ by Tadeusz Borowski
-* __The Marriage of Heaven and Hell__ by William Blake
+* __Here in Our Auschwitz, and Other Stories__ by Tadeusz Borowski (audiobook)
+* __Red Famine: Stalin's War on Ukraine__ by Anne Applebaum
 
-<div style="font-size:small" />Last updated at Thursday, 05 November 2026 14:09:47 -0500</div>
+<div style="font-size:small" />Last updated at Tuessday, 01 December 2026 08:38:33 -0500</div>
 
