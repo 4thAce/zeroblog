@@ -21,8 +21,8 @@ I still have some injections to take to safeguard my central nervous system, and
 
 * __Selections from the Cherubinic Seraphim__ by Angelus Silesius
 * __The Ladies' Paradise__ by &Eacute;mile Zola (audiobook)
+* __A Swim in a Pond in the Rain__ by George Saunders
 * __Here in Our Auschwitz, and Other Stories__ by Tadeusz Borowski (audiobook)
 * __Red Famine: Stalin's War on Ukraine__ by Anne Applebaum
 
 <div style="font-size:small" />Last updated at Tuessday, 01 December 2026 08:38:33 -0500</div>
-
