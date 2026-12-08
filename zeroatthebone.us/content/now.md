@@ -1,6 +1,6 @@
 +++
 title = "What's happening now"
-date = 2026-12-01T08:38:33-05:00
+date = 2026-12-07T19:08:55-05:00
 tags = [
     "now",
     "publishing"
@@ -13,8 +13,7 @@ draft = false
 
 <div align="center"><img src="https://milkfish08.s3.amazonaws.com/photo/blog/comets.jpeg" height=600 width=417 alt="Engraving of cometary orbits through the solar system" title="Comets" /></div><br clear="all" />
 
-* I have updated the links to the latest set of [published poems](/post/4q2026).
-* This is my last week on immunotherapy infusions.
+* I am happy I am no longer on the continuous infusion drips for the first time in seven months.
 I still have some injections to take to safeguard my central nervous system, and then I'll be done with treatments before Christmas!
 
 # Presently reading
@@ -25,4 +24,4 @@ I still have some injections to take to safeguard my central nervous system, and
 * __Here in Our Auschwitz, and Other Stories__ by Tadeusz Borowski (audiobook)
 * __Red Famine: Stalin's War on Ukraine__ by Anne Applebaum
 
-<div style="font-size:small" />Last updated at Tuessday, 01 December 2026 08:38:33 -0500</div>
+<div style="font-size:small" />Last updated at Monday, 07 December 2026 19:00:55 -0500</div>
