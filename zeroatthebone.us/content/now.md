@@ -1,6 +1,6 @@
 +++
 title = "What's happening now"
-date = 2026-12-07T19:08:55-05:00
+date = 2026-12-18T16:49:16-05:00
 tags = [
     "now",
     "publishing"
@@ -13,15 +13,15 @@ draft = false
 
 <div align="center"><img src="https://milkfish08.s3.amazonaws.com/photo/blog/comets.jpeg" height=600 width=417 alt="Engraving of cometary orbits through the solar system" title="Comets" /></div><br clear="all" />
 
-* I am happy I am no longer on the continuous infusion drips for the first time in seven months.
-I still have some injections to take to safeguard my central nervous system, and then I'll be done with treatments before Christmas!
+* This next week is the last week of cancer treatments.
+The week after, I'll have a biopsy that will tell us whether it looks like we wiped everything out.
+I am really looking forward to 2027, and will be writing something describing what I hope it has in store.
 
 # Presently reading
 
 * __Selections from the Cherubinic Seraphim__ by Angelus Silesius
-* __The Ladies' Paradise__ by &Eacute;mile Zola (audiobook)
 * __A Swim in a Pond in the Rain__ by George Saunders
 * __Here in Our Auschwitz, and Other Stories__ by Tadeusz Borowski (audiobook)
 * __Red Famine: Stalin's War on Ukraine__ by Anne Applebaum
 
-<div style="font-size:small" />Last updated at Monday, 07 December 2026 19:00:55 -0500</div>
+<div style="font-size:small" />Last updated at Friday, 18 Deccember 2026 16:49:16 -0500</div>
