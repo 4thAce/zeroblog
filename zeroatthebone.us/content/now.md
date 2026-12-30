@@ -1,6 +1,6 @@
 +++
 title = "What's happening now"
-date = 2026-12-18T16:49:16-05:00
+date = 2026-12-30T12:38:40-05:00
 tags = [
     "now",
     "publishing"
@@ -13,15 +13,15 @@ draft = false
 
 <div align="center"><img src="https://milkfish08.s3.amazonaws.com/photo/blog/comets.jpeg" height=600 width=417 alt="Engraving of cometary orbits through the solar system" title="Comets" /></div><br clear="all" />
 
-* This next week is the last week of cancer treatments.
-The week after, I'll have a biopsy that will tell us whether it looks like we wiped everything out.
-I am really looking forward to 2027, and will be writing something describing what I hope it has in store.
+* 2026 is a year where I didn't get to do a lot of things I would have liked, but I did do the one indispensable thing: to survive.
+Now that I'm retired my goals are different from when I was working for wages, however, because I only have to be accountable to myself.
+Looking beyond myself for next year, I hope I can live in a country that is dedicated to its ideals, one every citizen can be proud to call their own.
 
 # Presently reading
 
-* __Selections from the Cherubinic Seraphim__ by Angelus Silesius
+* __Histories__ by Herotodus (audiobook)
 * __A Swim in a Pond in the Rain__ by George Saunders
 * __Here in Our Auschwitz, and Other Stories__ by Tadeusz Borowski (audiobook)
 * __Red Famine: Stalin's War on Ukraine__ by Anne Applebaum
 
-<div style="font-size:small" />Last updated at Friday, 18 Deccember 2026 16:49:16 -0500</div>
+<div style="font-size:small" />Last updated at Wednesday, 30 December 2026 12:38:40 -0500</div>
