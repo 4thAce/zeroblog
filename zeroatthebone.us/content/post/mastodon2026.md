@@ -1,6 +1,6 @@
 +++
 title = "Mastodon 2026"
-date = 2026-12-01T08:32:47-04:00
+date = 2027-01-01T19:12:55-04:00
 tags = [
   "social",
   "media"
@@ -72,7 +72,10 @@ draft = false
 
 {{< stoot instance="beige.party" id="117660834096517678" >}}<hr />
 
-<!-- ## December 2026 -->
+## December 2026
 
-<div style="font-size:small">Updated Tuesday, 01 December 2026 08:32:47 -0500</div>
+{{< stoot instance="mastodon.social" id="117712865425762686" >}}<hr />
+{{< stoot instance="beige.party" id="117765517447835666" >}}<hr />
+
+<div style="font-size:small">Updated Friday, 01 January 2027 19:12:55 -0500</div>
 
